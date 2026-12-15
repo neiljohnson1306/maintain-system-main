@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@theme { --font-sans:"Inter",system-ui,sans-serif; --font-display:"Manrope",system-ui,sans-serif;
+ --color-navy:#081426; --color-navy2:#101F35; --color-brand:#2563EB; --color-cyan:#22D3EE; --color-mist:#F7F9FC; --color-ink:#172033; --color-slate:#667085; }
+body{font-family:var(--font-sans);color:var(--color-ink);background:#fff}
+h1,h2,h3{font-family:var(--font-display);letter-spacing:-.02em}
+:focus-visible{outline:3px solid var(--color-cyan);outline-offset:2px}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
