@@ -13,9 +13,6 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: maintain-system
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -28,7 +25,7 @@ jobs:
           VITE_FORMSPREE_ID: ${{ vars.VITE_FORMSPREE_ID }}
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: maintain-system/dist
+          path: dist
   deploy:
     needs: build
     runs-on: ubuntu-latest
